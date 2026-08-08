@@ -1,0 +1,10 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-plugin-manifest.json",
+  "name": "review-agents",
+  "displayName": "Review Agents (code-reviewer / refactor-worker)",
+  "version": "1.0.0",
+  "description": "Subagent สำหรับรีวิวโค้ด (read-only, isolated worktree) และ refactor ตามสเปกทีละ unit",
+  "author": { "name": "Neversitup Software" },
+  "license": "MIT",
+  "keywords": ["review", "agent", "refactor"]
+}

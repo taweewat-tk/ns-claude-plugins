@@ -1,0 +1,10 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-plugin-manifest.json",
+  "name": "pr-workflow",
+  "displayName": "PR Workflow (ship / review-pr)",
+  "version": "1.0.0",
+  "description": "ship → เปิด PR → review PR เชิงลึก ตาม checklist ของทีม",
+  "author": { "name": "Neversitup Software" },
+  "license": "MIT",
+  "keywords": ["pr", "review", "git", "workflow"]
+}

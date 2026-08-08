@@ -1,0 +1,11 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-plugin-manifest.json",
+  "name": "ts-quality-hooks",
+  "displayName": "TS Quality Hooks (typecheck guard + prettier)",
+  "version": "1.0.0",
+  "description": "PreToolUse guard บล็อก git commit ถ้า typecheck แดง + PostToolUse format ไฟล์ที่แก้ด้วย Prettier",
+  "author": { "name": "Neversitup Software" },
+  "license": "MIT",
+  "keywords": ["hooks", "typecheck", "prettier", "quality"],
+  "defaultEnabled": false
+}

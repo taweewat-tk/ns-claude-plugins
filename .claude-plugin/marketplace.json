@@ -1,0 +1,17 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-marketplace-manifest.json",
+  "name": "ns-claude-plugins",
+  "owner": {
+    "name": "Taweewat",
+    "url": "https://github.com/taweewat-tk"
+  },
+  "description": "Claude Code plugins ของทีม Neversitup — PR workflow, review agents, quality hooks",
+  "metadata": {
+    "pluginRoot": "./plugins"
+  },
+  "plugins": [
+    { "name": "pr-workflow", "source": "./plugins/pr-workflow" },
+    { "name": "review-agents", "source": "./plugins/review-agents" },
+    { "name": "ts-quality-hooks", "source": "./plugins/ts-quality-hooks" }
+  ]
+}
